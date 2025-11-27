@@ -1,0 +1,30 @@
+[
+    {
+        "Title": "The Batman",
+        "Year": "2022",
+        "imdbID": "tt1877830",
+        "Type": "movie",
+        "Poster": "https://m.media-amazon.com/images/M/MV5BMmU5NGJlMzAtMGNmOC00YjJjLTgyMzUtNjAyYmE4Njg5YWMyXkEyXkFqcGc@._V1_SX300.jpg"
+    },
+    {
+        "Title": "Italian Spiderman",
+        "Year": "2007",
+        "imdbID": "tt2705436",
+        "Type": "movie",
+        "Poster": "https://m.media-amazon.com/images/M/MV5BYWNiMmNlNmQtZTI2MS00MzAxLTgxM2QtNDY3ZGQxNDMwZDgzXkEyXkFqcGc@._V1_SX300.jpg"
+    },
+    {
+        "Title": "Batman Beyond: Return of the Joker",
+        "Year": "2000",
+        "imdbID": "tt0233298",
+        "Type": "movie",
+        "Poster": "https://m.media-amazon.com/images/M/MV5BNmRmODEwNzctYzU1MS00ZDQ1LWI2NWMtZWFkNTQwNDg1ZDFiXkEyXkFqcGdeQXVyNTI4MjkwNjA@._V1_SX300.jpg"
+    },
+    {
+        "Title": "Ice Age: Dawn of the Dinosaurs",
+        "Year": "2009",
+        "imdbID": "tt1080016",
+        "Type": "movie",
+        "Poster": "https://m.media-amazon.com/images/M/MV5BZWJjZDYwMjgtZDZiMy00YzcyLThjN2YtYjI1ZDQ2ZDJkOTVmXkEyXkFqcGc@._V1_SX300.jpg"
+    }
+]
